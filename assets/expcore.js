@@ -12,7 +12,8 @@
        by the Food Business Operator". source: https://foscos.fssai.gov.in/public/assets/docs/2.1.7.pdf, read 17 Dec 2026 (renewal timing and late
        fees were changed by later orders that could not be read in full, so the note does not state them)
      dsc: CCA Office Order dated 08 Dec 2026, para 3.5, "fresh end-user Digital Signature Certificates (DSCs) with a maximum validity period of one year
-       only". source: https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf, read 17 Dec 2026
+       only". source: https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf, read 17 Dec 2026; and the order of
+       29 Dec 2026 (all fresh DSCs issued from 01.01.2027: one year), https://cca.gov.in/sites/files/pdf/news/Extension_of_time_line_0001.pdf
      iec: Foreign Trade Policy 2023, para 2.05(d) and (e): update every year during April-June, confirm online if nothing changed, de-activated if not
        updated. source: https://content.dgft.gov.in/Website/Chapter_2_Revised_FTP_v1.2.2.pdf, read 17 Dec 2026
      puc: validity by emission norm and vehicle age (CMVR amendment, Nov 2026). source: https://newsonair.gov.in/govt-revises-puc-certificate-validity-extends-renewal-intervals-for-bs-vi-vehicles-for-six-months/, read 17 Dec 2026 */

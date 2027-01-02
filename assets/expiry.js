@@ -262,7 +262,7 @@
 
   var root = document.getElementById('exp');
   if (!root) return;
-  var go = function () { root.innerHTML = shell(); wire(root); };
+  var go = function () { root.innerHTML = '<div style="display:contents">' + shell() + '</div>'; wire(root.firstChild); };   /* a new box each time, or every click is handled twice after the language pack arrives (Renewed opened and shut at once) */
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
   document.addEventListener('ns-lang', go);
   window.NSExpUI = { shell: shell, wire: wire };
